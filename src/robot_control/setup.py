@@ -81,6 +81,7 @@ setup(
             # Lab 7 - Control dinámico HARTECH con gripper
             'test_dinamica_inversa_gripper_aba = robot_control_griper.test_dinamica_inversa_gripper_aba:main',
             'test_control_dinamico_gripper_gazebo = robot_control_griper.test_control_dinamico_gripper_gazebo:main',
+            'q_cmd_publisher = robot_control.q_cmd_publisher:main',
         ],
     },
 )
